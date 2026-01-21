@@ -1,0 +1,43 @@
+# Environment
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# HuggingFace cache (optional but recommended)
+.cache/
+hf_cache/
+~/.cache/huggingface/
+
+# Model artifacts (if any get saved)
+*.bin
+*.pt
+*.ckpt
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/

@@ -1,0 +1,72 @@
+MODEL_ARCHITECTURES = [
+    {
+        "name": "GPT (Generic)",
+        "architecture": "Decoder-Only",
+        "training_objective": "Next-token prediction",
+        "inference_strategy": "Autoregressive token generation",
+        "alignment_method": "RLHF",
+        "open_source": False,
+        "context_window": 8192,
+        "latency_profile": "Low",
+        "memory_behavior": "Limited; older tokens get less attention",
+        "strengths": "Strong reasoning, general chat, creative generation",
+        "limitations": "Can hallucinate; limited transparency",
+        "best_use_cases": "Chatbots, code generation, creative writing"
+    },
+    {
+        "name": "Claude (Generic)",
+        "architecture": "Decoder-Only",
+        "training_objective": "Next-token prediction + constitutional alignment",
+        "inference_strategy": "Autoregressive generation",
+        "alignment_method": "Constitutional AI + RLHF",
+        "open_source": False,
+        "context_window": 200000,
+        "latency_profile": "Medium",
+        "memory_behavior": "Excellent long document handling",
+        "strengths": "Safer outputs, huge context window",
+        "limitations": "Closed ecosystem, expensive",
+        "best_use_cases": "Enterprise chat, long-document Q&A"
+    },
+    {
+        "name": "Gemini (Generic)",
+        "architecture": "Decoder-Only + Multimodal encoder",
+        "training_objective": "Multimodal next-token prediction",
+        "inference_strategy": "Autoregressive generation",
+        "alignment_method": "RLHF + internal safety tuning",
+        "open_source": False,
+        "context_window": 32000,
+        "latency_profile": "Low",
+        "memory_behavior": "Moderate long-context handling",
+        "strengths": "Multimodal reasoning (text + image + code)",
+        "limitations": "Closed-source",
+        "best_use_cases": "AI assistants, multimodal tasks"
+    },
+    {
+        "name": "LLaMA-2",
+        "architecture": "Decoder-Only",
+        "training_objective": "Next-token prediction",
+        "inference_strategy": "Autoregressive generation",
+        "alignment_method": "Optional community fine-tuning",
+        "open_source": True,
+        "context_window": 4096,
+        "latency_profile": "Low",
+        "memory_behavior": "Standard transformer attention",
+        "strengths": "Customizable, private deployments, free",
+        "limitations": "Shorter context window",
+        "best_use_cases": "Local inference, fine-tuned domain models"
+    },
+    {
+        "name": "FLAN-T5",
+        "architecture": "Encoder-Decoder",
+        "training_objective": "Sequence-to-sequence learning",
+        "inference_strategy": "Encodes input then decodes output",
+        "alignment_method": "Instruction fine-tuning",
+        "open_source": True,
+        "context_window": 2048,
+        "latency_profile": "Medium",
+        "memory_behavior": "Full input context preserved in encoder",
+        "strengths": "Summarization, translation, structured outputs",
+        "limitations": "Weak at open-ended dialogue",
+        "best_use_cases": "Summaries, transformations, instruction tasks"
+    }
+]
