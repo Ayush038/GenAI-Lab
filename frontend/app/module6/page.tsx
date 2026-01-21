@@ -33,7 +33,6 @@ export default function Module6EvaluationPage() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-[#020617] via-[#020617] to-[#0f172a] text-white p-10">
 
-      {/* Header */}
       <h1 className="text-4xl font-bold text-center tracking-wide mb-4">
         LLM Evaluation Metrics Dashboard
       </h1>
@@ -43,7 +42,6 @@ export default function Module6EvaluationPage() {
         cannot be judged by intuition alone.
       </p>
 
-      {/* Input Section */}
       <div className="grid lg:grid-cols-2 gap-8 mb-16">
 
         <div className="rounded-2xl p-6 bg-white/5 border border-white/10 backdrop-blur-xl">
@@ -73,7 +71,6 @@ export default function Module6EvaluationPage() {
         </div>
       </div>
 
-      {/* Action */}
       <div className="text-center mb-20">
         <button
           onClick={runEvaluation}
@@ -84,7 +81,6 @@ export default function Module6EvaluationPage() {
         </button>
       </div>
 
-      {/* Results */}
       {result && (
         <>
           <h2 className="text-3xl font-bold text-center text-sky-400 mb-10">
@@ -122,7 +118,6 @@ export default function Module6EvaluationPage() {
             />
           </div>
 
-          {/* Chart */}
           <div className="mt-10 mb-20">
             <h3 className="text-xl font-semibold text-center text-sky-400 mb-6">
               Metric Comparison (0–1 Scale)
@@ -149,7 +144,6 @@ export default function Module6EvaluationPage() {
         </>
       )}
 
-      {/* Explanation Section */}
       <div className="mt-24">
 
         <h2 className="text-3xl font-bold text-center text-sky-400 mb-10">
@@ -188,7 +182,6 @@ export default function Module6EvaluationPage() {
   )
 }
 
-/* -------------------- Components -------------------- */
 
 function MetricCard({
   title,

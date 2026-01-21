@@ -38,7 +38,6 @@ export default function Module5Page() {
   const [regenerating, setRegenerating] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  /* ---------- Toast state (NEW) ---------- */
   const [toast, setToast] = useState<Toast | null>(null);
 
   useEffect(() => {
@@ -47,7 +46,6 @@ export default function Module5Page() {
     return () => clearTimeout(timer);
   }, [toast]);
 
-  /* -------------------- Helpers -------------------- */
 
   const getBestAnswer = () => {
     if (!answers) return null;
@@ -69,7 +67,6 @@ export default function Module5Page() {
     setError(null);
   };
 
-  /* -------------------- API Calls -------------------- */
 
   const generateAnswers = async () => {
     if (!prompt.trim()) return;
@@ -115,7 +112,6 @@ export default function Module5Page() {
     setRewards(data.rewards);
     setSubmitting(false);
 
-    /* ---------- Toast trigger (NEW) ---------- */
     setToast({
       icon: "✅",
       message: "Rankings submitted successfully"
@@ -142,14 +138,12 @@ export default function Module5Page() {
     setRegenerated(data.output);
     setRegenerating(false);
 
-    /* ---------- Toast trigger (NEW) ---------- */
     setToast({
       icon: "✨",
       message: "Response regenerated using Rank-1 preference"
     });
   };
 
-  /* -------------------- UI -------------------- */
 
   return (
     <div
@@ -161,7 +155,7 @@ export default function Module5Page() {
         to-[#7c2d12]
       "
     >
-      {/* Header */}
+
       <h1 className="text-4xl font-bold text-center mb-2">
         RLHF Simulation Lab
       </h1>
@@ -173,7 +167,6 @@ export default function Module5Page() {
         and regenerate answers conditioned on feedback.
       </p>
 
-      {/* Prompt */}
       <div className="max-w-4xl mx-auto mb-10">
         <textarea
           value={prompt}
@@ -210,7 +203,6 @@ export default function Module5Page() {
         </div>
       )}
 
-      {/* Answers */}
       {answers && (
         <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl font-semibold mb-6 text-center text-fuchsia-300">
@@ -279,7 +271,6 @@ export default function Module5Page() {
         </div>
       )}
 
-      {/* Rewards + Actions */}
       {rewards && (
         <div className="
           max-w-xl mx-auto mt-10
@@ -331,7 +322,6 @@ export default function Module5Page() {
         </div>
       )}
 
-      {/* Regenerated Output */}
       {regenerated && (
         <div className="
           max-w-4xl mx-auto mt-10
@@ -356,7 +346,6 @@ export default function Module5Page() {
         </div>
       )}
 
-      {/* ---------- Toast UI (NEW) ---------- */}
       {toast && (
         <div
           className="

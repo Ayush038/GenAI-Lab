@@ -37,8 +37,7 @@ export default function Module7ComparisonPage() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-[#020617] via-[#020617] to-[#0f172a] text-white p-12">
-      
-      {/* Header */}
+
       <h1 className="text-5xl font-bold text-center mb-6 tracking-wide">
         Open vs Closed LLMs
       </h1>
@@ -49,7 +48,6 @@ export default function Module7ComparisonPage() {
         long-term engineering and business viability.
       </p>
 
-      {/* Comparison Grid */}
       <div className="grid lg:grid-cols-2 gap-12 mb-24">
         <GlassCard
           title="Open-Source Models"
@@ -66,7 +64,6 @@ export default function Module7ComparisonPage() {
         />
       </div>
 
-      {/* Decision Section */}
       <div className="max-w-5xl mx-auto text-center">
         <h2 className="text-3xl font-bold text-emerald-400 mb-6">
           The Real Industry Pattern
@@ -96,7 +93,6 @@ export default function Module7ComparisonPage() {
   )
 }
 
-/* ---------------- Components ---------------- */
 
 function GlassCard({
   title,

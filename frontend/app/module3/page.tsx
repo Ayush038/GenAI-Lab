@@ -67,7 +67,6 @@ export default function Module3Page() {
         its fixed context window — and what gets silently discarded.
       </p>
 
-      {/* Controls */}
       <div className="flex flex-col lg:flex-row gap-6 max-w-6xl mx-auto mb-10">
 
         <textarea
@@ -138,14 +137,12 @@ export default function Module3Page() {
         </div>
       </div>
 
-      {/* Error */}
       {error && (
         <div className="text-center text-red-400 text-sm mb-6">
           {error}
         </div>
       )}
 
-      {/* Result */}
       {loading && (
         <div className="max-w-xl mx-auto p-8 rounded-2xl bg-white/5 border border-white/10 backdrop-blur text-center animate-pulse">
           <h2 className="text-xl font-semibold text-sky-400 mb-2">
@@ -160,7 +157,6 @@ export default function Module3Page() {
       {!loading && result && (
         <div className="max-w-6xl mx-auto">
 
-          {/* Metrics */}
           <div className="grid md:grid-cols-4 gap-6 mb-8">
             {[
               ["Token Count", result.token_count],
@@ -180,7 +176,6 @@ export default function Module3Page() {
             ))}
           </div>
 
-          {/* Usage bar */}
           <div className="mb-8">
             <div className="flex justify-between text-xs text-slate-400 mb-1">
               <span>Context Usage</span>
@@ -201,7 +196,6 @@ export default function Module3Page() {
             </div>
           )}
 
-          {/* Context diff */}
           <div className="grid md:grid-cols-2 gap-8">
             <div className="bg-white/5 backdrop-blur p-6 rounded-2xl border border-white/10">
               <h3 className="text-lg font-semibold text-green-400 mb-2">
